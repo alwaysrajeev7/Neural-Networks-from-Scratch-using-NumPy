@@ -11,13 +11,13 @@
 
 This project explores the internal mechanisms of Artificial Neural Networks (ANNs) by deriving their mathematics from first principles and implementing their core operations using Python and NumPy.
 
-Rather than relying on high-level deep learning frameworks or automatic differentiation, the project develops dense layers, activation functions, loss functions, forward propagation, backpropagation, and gradient-based parameter updates explicitly.
+Rather than relying on high-level deep learning frameworks, the project develops dense layers, activation functions, loss functions, forward propagation, backpropagation, and gradient-based parameter updates explicitly.
 
-The repository combines handwritten mathematical derivations, architecture diagrams, technical documentation, and Jupyter Notebook implementations. It progresses from a single artificial neuron to multilayer networks for regression and multiclass classification.
+The repository combines handwritten mathematical derivations, architecture diagrams, technical documentation, and Jupyter Notebook implementations. It progresses from a single artificial neuron to multilayer neural networks for regression and multiclass classification.
 
 ## Independent Work and Learning Approach
 
-This is a course-guided, independently developed project based on Vizuara's [Building Neural Networks from Scratch](https://www.youtube.com/playlist?list=PLPTV0NXA_ZSj6tNyn_UadmUeU3Q3oR-hu) lecture series, taught by **Dr. Raj Abhijit Dandekar**.
+This is a course-guided, independently developed project based on Vizuara's [Building Neural Networks from Scratch](https://www.youtube.com/playlist?list=PLPTV0NXA_ZSj6tNyn_UadmUeU3Q3oR-hu) lecture series, taught by **Dr. Raj Abhijit Dandekar[https://in.linkedin.com/in/raj-abhijit-dandekar-67a33118a?original_referer=https%3A%2F%2Fwww.google.com%2F]**.
 
 The course provided the conceptual foundations and a mathematical problem-solving approach: how to reason about neural networks, apply the chain rule, trace gradient flow, and approach the derivation of backpropagation. I built upon this guidance by independently working through the mathematics and translating it into NumPy implementations.
 
@@ -25,16 +25,16 @@ My independent contributions include:
 
 - Writing my own step-by-step mathematical derivations and handwritten notes, rather than copying lecture materials.
 - Extending backpropagation derivations to different network architectures, layer widths, and depths, including networks with three, four, and more layers.
-- Deriving gradients for regression and multiclass classification, including the combined Softmax and categorical cross-entropy gradient.
-- Translating scalar partial derivatives into generalized, vectorized matrix formulations.
-- Implementing dense layers, activation functions, loss functions, forward and backward passes, and gradient descent from scratch using NumPy.
+- Deriving gradients for regression and multiclass classification, including the combined Softmax and Categorical Cross Entropy gradient.
+- Translating partial derivatives into generalized, vectorized matrix formulations.
+- Implementing Dense Layers, Activation Functions, Loss Functions, Forward and Backward passes, and Gradient descent from scratch using NumPy.
 - Experimenting with regression networks containing different numbers of hidden layers and documenting the mathematical and implementation details.
 
 The instructor's contribution is the conceptual guidance and methodology that shaped my understanding. The derivations, handwritten mathematical notes, technical documentation, and NumPy implementations presented here are my own work, developed by applying and extending what I learned from the course. The aim is to understand and implement established neural network algorithms independently, not to claim invention of those algorithms.
 
 ### Iterative Derivation, Debugging, and Refinement
 
-The mathematical notes and notebook implementations in this repository are the result of an iterative process of independent reasoning, experimentation, and refinement. They were developed through multiple revisions rather than copied from lecture materials or completed in a single attempt.
+The mathematical notes and notebook implementations in this repository are the result of an iterative process of conceptual guidance, independent reasoning, experimentation and refinement. They were developed through multiple revisions rather than copied from lecture materials or completed in a single attempt.
 
 My development process involved:
 
